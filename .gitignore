@@ -12,6 +12,7 @@ workspace/
 workspace_*/
 colab_bundle/
 *.mp4
+!demos/*.mp4
 *.avi
 *.blend
 *.blend1
