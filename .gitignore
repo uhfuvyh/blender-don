@@ -1,0 +1,30 @@
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Workspaces, renders, and Colab staging bundle
+workspace/
+workspace_*/
+colab_bundle/
+*.mp4
+*.avi
+*.blend
+*.blend1
+
+# Large model weights (>100 MB, exceed GitHub's file limit)
+PartCrafter/pretrained_weights/
+hoifhli_release/data/smpl_all_models/
+hoifhli_release/experiments/*/weights/
+*.safetensors
+*.ckpt
+
+# Generated runtime results & caches
+hoifhli_release/results/
+hoifhli_release/grasp_generation/experiments/
+hoifhli_release/all_object_data_dict_for_eval.pkl.bak
+PartCrafter/results/
